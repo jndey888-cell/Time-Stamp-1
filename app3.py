@@ -11,7 +11,6 @@ def home():
         "message": "AceGPT Time API running ✅"
     })
 
-# 🔥 THIS IS THE MISSING ROUTE
 @app.route("/now", methods=["GET"])
 def get_time():
     ist = pytz.timezone("Asia/Kolkata")
